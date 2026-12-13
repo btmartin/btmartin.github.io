@@ -1,7 +1,7 @@
 // TBAInterface funcitons to pull data from TheBlueAlliance.com
 var teams = null;
 var schedule = null;
-var authKey = "ih1nhDJZ55u5KHSvzDvR8wsN8cwItSQya0LihbYTmBpY77nG91AD4rDIEENhqaYu";
+var authKey = "" // Removed hardcoded key;
 /**
  * Get list of teams in event
  *
